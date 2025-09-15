@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Ramo de flores amarillas</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: white;
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+    }
+
+    .container {
+      text-align: center;
+    }
+
+    img {
+      width: 250px;
+      display: block;
+      margin: 10px auto;
+      animation: flotar 3s ease-in-out infinite;
+    }
+
+    @keyframes flotar {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+
+    .cartel {
+      background: #fff3b0;
+      border: 3px solid #f4a261;
+      border-radius: 12px;
+      padding: 10px 20px;
+      font-size: 22px;
+      font-weight: bold;
+      color: #6a040f;
+      margin-bottom: 15px;
+    }
+
+    .botones {
+      margin-top: 15px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin: 10px;
+    }
+    .si {
+      background-color: #2a9d8f;
+      color: white;
+    }
+    .no {
+      background-color: #e63946;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <div class="container" id="principal">
+    <div class="cartel">Para la mujer más hermosa</div>
+    <img src="1.png" alt="Ramo de flores">
+    <div class="cartel">¿Quieres que me quede en tu vida?</div>
+    <div class="botones">
+      <button class="si" id="siBtn">Sí 💖</button>
+      <button class="no" id="noBtn">No 💔</button>
+    </div>
+  </div>
+
+  <script>
+    // Seleccionamos los botones
+    const botonNo = document.getElementById('noBtn');
+    const botonSi = document.getElementById('siBtn');
+
+    // Cuando se presiona "No", desaparece
+    botonNo.addEventListener('click', () => {
+      botonNo.style.display = 'none';
+    });
+
+    // Cuando se presiona "Sí", aparece el mensaje
+    botonSi.addEventListener('click', () => {
+      alert('¡Ya sabiaaa que querías que me quedara, te amo! 💖');
+    });
+  </script>
+</body>
+</html>
